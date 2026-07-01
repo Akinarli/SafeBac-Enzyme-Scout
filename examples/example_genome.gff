@@ -1,0 +1,13 @@
+##gff-version 3
+#!example genome annotation for SafeBac-EnzymeScout demo (contig: demo_contig)
+demo_contig	example	region	1	2200	.	+	.	ID=demo_contig
+demo_contig	example	gene	100	300	.	+	.	ID=gene-P1
+demo_contig	example	CDS	100	300	.	+	0	ID=cds-P1;gene=amyDemo;protein_id=P1
+demo_contig	example	gene	500	700	.	+	.	ID=gene-P2
+demo_contig	example	CDS	500	700	.	+	0	ID=cds-P2;gene=xynDemo;protein_id=P2
+demo_contig	example	gene	900	1100	.	+	.	ID=gene-P3
+demo_contig	example	CDS	900	1100	.	+	0	ID=cds-P3;gene=pelDemo;protein_id=P3
+demo_contig	example	gene	1300	1600	.	+	.	ID=gene-P4
+demo_contig	example	CDS	1300	1600	.	+	0	ID=cds-P4;gene=aprDemo;protein_id=P4
+demo_contig	example	gene	1800	2000	.	+	.	ID=gene-P5
+demo_contig	example	CDS	1800	2000	.	+	0	ID=cds-P5;gene=hypDemo;protein_id=P5

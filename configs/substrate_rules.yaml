@@ -1,0 +1,18 @@
+# Enzyme class -> agro-food side-stream mapping (rule-based set relation, no score).
+# Statuses allowed: supported | conditional_support | manual_review | not_supported | not_evaluated
+side_streams:
+  amylase:
+    side_stream: "starch-rich waste"
+    status: supported
+  protease:
+    side_stream: "protein-rich waste"
+    status: supported
+  xylanase:
+    side_stream: "xylan-rich plant residue"
+    status: supported
+  pectinase:
+    side_stream: "pectin-rich fruit waste"
+    status: supported
+  cellulase:
+    side_stream: "cellulose-rich plant residue"
+    status: conditional_support   # out of core V1 scope

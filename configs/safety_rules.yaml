@@ -1,0 +1,31 @@
+# V2 safety configuration. SafeBac uses HARD-GATES and WARNINGS only — never a safety score.
+# These thresholds are conservative and only produce "manual_review" / "hold" warnings.
+# Absence of a warning is NOT a safety approval (missing evidence != negative evidence).
+
+fastani:
+  # ANI interpretation for the *internal* taxonomy pre-check only.
+  species_level_min_ani: 95.0   # >= this vs a same-species reference -> species-level match supported
+  related_min_ani: 90.0         # 90-95 -> related, manual review
+  # References whose name matches any of these tokens raise a Bacillus cereus group warning
+  bcereus_group_tokens:
+    - cereus
+    - thuringiensis
+    - anthracis
+    - mycoides
+    - cytotoxicus
+
+rgi:
+  # RGI/CARD hit cutoff classes that count as a reportable AMR marker.
+  reportable_cutoffs:
+    - Perfect
+    - Strict
+  # 'Loose' hits are reported but only as manual_review.
+
+vfdb:
+  enabled_thresholds: false   # default: report counts + top hits as manual_review, no auto condemnation
+  min_pident: 80.0
+  max_evalue: 1.0e-10
+
+antismash:
+  # Any detected BGC region -> manual review recommended. No cluster type is auto-condemned.
+  report_all_regions: true

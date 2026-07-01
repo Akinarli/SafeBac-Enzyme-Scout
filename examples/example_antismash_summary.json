@@ -1,0 +1,10 @@
+{
+  "records": [
+    {
+      "id": "demo_contig",
+      "areas": [
+        {"start": 800, "end": 1200, "products": ["nrps"]}
+      ]
+    }
+  ]
+}

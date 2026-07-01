@@ -1,0 +1,36 @@
+# Enzyme-family evidence configuration.
+# These are conservative, family-level mappings. Family evidence is candidate-level
+# evidence only; it does NOT prove substrate specificity or enzyme activity.
+
+# CAZyme (dbCAN) family -> enzyme class
+cazyme_classes:
+  GH13:   amylase
+  GH10:   xylanase
+  GH11:   xylanase
+  GH28:   pectinase
+  PL1:    pectinase
+  CE8:    pectinase   # esterase support only; contextual / manual review
+
+# MEROPS clan/family prefix -> enzyme class (protease)
+merops_protease_clans:
+  - S8
+  - S1
+  - M4
+  - M14
+  - A1
+  - C1
+  - T1
+
+# dbCAN threshold handling. If dbCAN provides a "+" tool consensus we treat it as
+# family_supported. If only a single tool or raw value is present we mark manual_review.
+dbcan:
+  min_tool_consensus: 2   # number of dbCAN sub-tools (HMMER/dbCAN-sub/DIAMOND) that must agree
+  # When tool consensus column is absent, never invent a threshold -> manual_review.
+
+# MEROPS DIAMOND thresholds. Disabled by default (None) so a raw hit is only
+# "merops_hit_detected_manual_review" until the user explicitly opts into thresholds.
+merops_thresholds:
+  enabled: false
+  min_pident: 40.0
+  max_evalue: 1.0e-5
+  min_bitscore: 50.0

@@ -1,0 +1,6 @@
+candidate_category,priority,definition
+membrane_associated_warning,1,Enzyme-family evidence exists but a multi-pass transmembrane topology was detected; warning overrides optimistic categories
+manual_review,2,Conflicting evidence, missing critical data, keyword-only evidence, uncertain topology/secretion, or incompatible enzyme-class assignments
+enzyme_candidate_but_secretion_uncertain,3,Enzyme-family evidence supported but secretion is not supported or not evaluated
+extracellular_industrial_candidate,4,Enzyme-family evidence supported AND secretion supported AND no multi-pass membrane warning AND substrate match supported
+not_candidate,5,No supported enzyme-family evidence in analyzed layers

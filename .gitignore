@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+
+# SafeBac run outputs (generated; not part of the repo)
+outputs/
+!examples/expected_candidate_report.md
+
+# Local config copied from the example
+configs/paths.yaml
+
+# Large / external / licensed data — never commit
+# (bioinformatics DBs, SignalP weights, genome downloads, tool outputs)
+*.dmnd
+*.hmm
+*.faa
+!examples/*.faa
+!data/reference_enzymes.faa
+*.fna
+*.gbk
+*.gbff
+*.3line
+!examples/*.3line
+
+# Original prompt kept only as START_PROMPT.md (this is the raw duplicate)
+start prompt.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Plugin artifacts (impeccable writes an audit cache into the project)
+.impeccable/

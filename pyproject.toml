@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safebac-enzymescout"
+version = "1.0.0"
+description = "Evidence-gated bioinformatics pipeline for secreted industrial enzyme candidates from Bacillus proteomes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "SafeBac-EnzymeScout contributors" }]
+keywords = ["bioinformatics", "bacillus", "enzyme", "cazyme", "secretion", "decision-support"]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "biopython>=1.81",
+    "typer>=0.9",
+    "rich>=13.0",
+    "jinja2>=3.1",
+    "markdown>=3.5",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30"]
+dev = ["pytest>=7.4"]
+ml = ["scikit-learn", "scipy", "matplotlib", "networkx", "mapie", "scikit-optimize"]
+
+[project.scripts]
+safebac = "run_pipeline:app"
+
+[tool.setuptools]
+py-modules = ["run_pipeline", "app"]
+
+[tool.setuptools.packages.find]
+include = ["safebac*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

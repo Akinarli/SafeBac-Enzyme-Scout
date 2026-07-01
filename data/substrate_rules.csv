@@ -1,0 +1,6 @@
+enzyme_class,matched_side_stream,substrate_match_status,note
+amylase,starch-rich waste,supported,Amylases hydrolyse starch; relevant to starch-rich agro-food side-streams
+protease,protein-rich waste,supported,Proteases hydrolyse proteins; relevant to protein-rich side-streams
+xylanase,xylan-rich plant residue,supported,Xylanases hydrolyse xylan; relevant to lignocellulosic plant residues
+pectinase,pectin-rich fruit waste,supported,Pectinases hydrolyse pectin; relevant to fruit/vegetable processing waste
+cellulase,cellulose-rich plant residue,conditional_support,Out of core V1 scope; mapping provided for context only

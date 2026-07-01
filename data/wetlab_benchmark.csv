@@ -1,0 +1,12 @@
+organism,strain,genome_accession,protein_id,gene,enzyme_class,enzyme_family,signalp_prediction,tm_status,substrate,side_stream,literature_reference,activity_tested,activity_result,extracellular_or_intracellular,pH,temperature,assay_method,evidence_category,label
+Bacillus subtilis,168,GCF_000009045.1,NP_388186.2,amyE,amylase,GH13,SP,GLOB,starch,starch-rich waste,PMID:3918991,yes,positive,extracellular,,,starch hydrolysis assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_389765.1,xynA,xylanase,GH11,SP,GLOB,xylan,xylan-rich plant residue,PMID:10664837,yes,positive,extracellular,,,xylan reducing-sugar assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_388637.1,pel,pectinase,PL1,SP,GLOB,pectate,pectin-rich fruit waste,PMID:8262178,yes,positive,extracellular,,,pectate lyase assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_388911.2,aprE,protease,S8,SP,GLOB,protein,protein-rich waste,PMID:11101663,yes,positive,extracellular,,,casein/azocasein assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_389353.1,nprE,protease,M4,SP,GLOB,protein,protein-rich waste,PMID:8436952,yes,positive,extracellular,,,casein/azocasein assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_388991.1,nprB,protease,M4,SP,GLOB,protein,protein-rich waste,SubtiWiki:nprB,yes,positive,extracellular,,,casein assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_389413.1,bpr,protease,S8,SP,GLOB,protein,protein-rich waste,PMID:2106512,yes,positive,extracellular,,,casein assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_388106.1,mpr,protease,S1,SP,GLOB,protein,protein-rich waste,PMID:21819557,yes,positive,extracellular,,,glutamyl-endopeptidase assay,characterized_secreted_enzyme,1
+Bacillus subtilis,168,GCF_000009045.1,NP_387882.1,dnaA,none,,OTHER,GLOB,,,SubtiWiki:dnaA,yes,negative,intracellular,,,,cytoplasmic_replication_protein,0
+Bacillus subtilis,168,GCF_000009045.1,NP_387883.1,dnaN,none,,OTHER,GLOB,,,SubtiWiki:dnaN,yes,negative,intracellular,,,,cytoplasmic_replication_protein,0
+Bacillus subtilis,168,GCF_000009045.1,NP_387884.1,yaaK,none,,OTHER,GLOB,,,SubtiWiki:rnpZ,yes,negative,intracellular,,,,cytoplasmic_rna_binding_protein,0

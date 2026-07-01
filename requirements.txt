@@ -1,0 +1,20 @@
+# SafeBac-EnzymeScout V1 runtime + dev dependencies (conda env: safebac)
+pandas>=2.0
+numpy>=1.24
+biopython>=1.81
+typer>=0.9
+rich>=13.0
+jinja2>=3.1
+markdown>=3.5
+streamlit>=1.30
+openpyxl>=3.1
+pyarrow>=14.0
+tqdm>=4.66
+pyyaml>=6.0
+reportlab>=4.0     # PDF report generation (scripts/make_report_pdf.py)
+pytest>=7.4
+
+# Turnkey genome analysis (scripts/analyze_genome.py) additionally uses NCBI `datasets`
+# (in the safebac env) and external tool conda envs: dbcan, biolib, fastani, rgi, gecco
+# (and optionally signalp6, antismash-lite). GECCO: `conda create -n gecco python=3.10 -y
+# && conda run -n gecco pip install gecco-tool`.

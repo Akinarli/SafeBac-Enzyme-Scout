@@ -1,0 +1,16 @@
+family_id,family_type,enzyme_class,note,base_evidence_level
+GH13,cazyme,amylase,GH13 is associated with alpha-amylase / glycoside hydrolase activity; family-level evidence only,family_supported
+GH10,cazyme,xylanase,GH10 endo-1.4-beta-xylanase family; family-level evidence only,family_supported
+GH11,cazyme,xylanase,GH11 endo-1.4-beta-xylanase family; family-level evidence only,family_supported
+GH28,cazyme,pectinase,GH28 polygalacturonase family; family-level evidence only,family_supported
+PL1,cazyme,pectinase,PL1 pectate/pectin lyase family; family-level evidence only,family_supported
+CE8,cazyme,pectinase,CE8 pectin methylesterase; supports pectin context but esterase not depolymerase; contextual,manual_review
+GH48,cazyme,cellulase,GH48 cellulase family; out of core V1 scope but recognized,manual_review
+GH5,cazyme,cellulase,GH5 broad glycoside hydrolase; out of core V1 scope; contextual,manual_review
+S8,merops,protease,MEROPS S8 subtilisin-like serine protease clan,family_supported
+S1,merops,protease,MEROPS S1 chymotrypsin-like serine protease clan,family_supported
+M4,merops,protease,MEROPS M4 thermolysin-like metalloprotease clan,family_supported
+M14,merops,protease,MEROPS M14 carboxypeptidase metalloprotease clan,family_supported
+A1,merops,protease,MEROPS A1 pepsin-like aspartic protease clan,family_supported
+C1,merops,protease,MEROPS C1 papain-like cysteine protease clan,family_supported
+T1,merops,protease,MEROPS T1 threonine protease clan,family_supported

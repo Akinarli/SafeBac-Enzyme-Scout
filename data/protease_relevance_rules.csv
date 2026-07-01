@@ -1,0 +1,16 @@
+merops_clan,relevance,note
+S8,industrial_protease_candidate,Subtilisin-like serine proteases; classic Bacillus secreted industrial alkaline proteases
+M4,industrial_protease_candidate,Thermolysin-like neutral metalloproteases; common secreted industrial proteases
+S1,industrial_protease_candidate,Chymotrypsin-like serine proteases incl. secreted glutamyl-endopeptidase
+A1,industrial_protease_candidate,Pepsin-like aspartic proteases; used industrially (manual review)
+C1,industrial_protease_candidate,Papain-like cysteine proteases; used industrially (manual review)
+S11,housekeeping_peptidase_manual_review,D-Ala-D-Ala carboxypeptidases / penicillin-binding proteins; cell-wall biosynthesis
+S12,housekeeping_peptidase_manual_review,Cell-wall amidase/carboxypeptidase; peptidoglycan housekeeping
+S13,housekeeping_peptidase_manual_review,D-Ala-D-Ala carboxypeptidase; cell-wall housekeeping
+M15,housekeeping_peptidase_manual_review,Murein DD/LD-endopeptidase; cell-wall housekeeping
+M23,housekeeping_peptidase_manual_review,Peptidoglycan lytic endopeptidase / autolysin
+C40,housekeeping_peptidase_manual_review,Cell-wall DL-endopeptidase / autolysin / muropeptidase
+C82,housekeeping_peptidase_manual_review,L/D-transpeptidase-like; cell-wall housekeeping
+T3,housekeeping_peptidase_manual_review,Gamma-glutamyltranspeptidase; not a classical industrial protease
+S41,housekeeping_peptidase_manual_review,C-terminal processing protease (Ctp); processing/housekeeping role
+S26,housekeeping_peptidase_manual_review,Signal peptidase; processing role and not industrial protease

@@ -1,0 +1,3 @@
+ORF_ID	Contig	Start	Stop	Orientation	Cut_Off	Pass_Bitscore	Best_Hit_Bitscore	Best_Hit_ARO	Best_Identities	ARO	Model_type	Drug Class	Resistance Mechanism	AMR Gene Family
+demo_contig_4 # 1300 # 1600	demo_contig	1300	1600	+	Strict	250	410.0	blaDemo	88.0	3000001	protein homolog model	cephalosporin	antibiotic inactivation	class A beta-lactamase
+demo_contig_9 # 1800 # 2000	demo_contig	1800	2000	+	Loose	250	95.0	someLooseMarker	32.0	3000999	protein homolog model	tetracycline	antibiotic efflux	major facilitator

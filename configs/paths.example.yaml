@@ -1,0 +1,27 @@
+# SafeBac-EnzymeScout — example paths configuration
+# Copy this file to paths.yaml and edit to match your local environment.
+# Nothing here is committed-secret; SignalP weights and licensed software must NOT be committed.
+
+organism: "Bacillus subtilis 168"
+
+# V1 required inputs
+inputs:
+  fasta:      "~/safebac_test/bsubtilis/proteins_clean.faa"
+  dbcan:      "~/safebac_test/bsubtilis/dbcan_out/overview.tsv"
+  merops:     "~/safebac_test/bsubtilis/merops_hits.tsv"
+  signalp:    "~/safebac_test/bsubtilis/signalp6_out_full_clean/prediction_results.txt"
+  deeptmhmm:  "~/safebac_test/bsubtilis/biolib_results/predicted_topologies.3line"
+
+# V2 optional inputs (safety layer) — leave null until generated
+safety_inputs:
+  fastani:    null   # "~/safebac_test/bsubtilis/v2_outputs/fastani/bsubtilis_fastani.tsv"
+  rgi:        null   # "~/safebac_test/bsubtilis/v2_outputs/rgi/bsubtilis_rgi.txt"
+  vfdb:       null   # "~/safebac_test/bsubtilis/v2_outputs/vfdb/bsubtilis_vfdb_hits.tsv"
+  antismash:  null   # "~/safebac_test/bsubtilis/v2_outputs/antismash/"
+
+# Rule tables (shipped with the repo)
+rules:
+  enzyme_family_rules: "data/enzyme_family_rules.csv"
+  substrate_rules:     "data/substrate_rules.csv"
+
+output_dir: "outputs/"
